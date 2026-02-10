@@ -1,0 +1,14 @@
+2026-02-10 14:56:18,338 INFO Searching r/startrek for 'Starfleet Academy' (limit=100, sort=new, t=all)
+2026-02-10 14:56:19,684 INFO Searching r/DaystromInstitute for 'Starfleet Academy' (limit=100, sort=new, t=all)
+2026-02-10 14:56:20,711 INFO Found 200 unique posts across subreddits/terms.
+2026-02-10 14:56:21,572 INFO Wrote plot: C:\Users\jjf3\Projects\rewindOS_sfa_StarTrekSub_Tracker\out\starfleet_academy_episode_comment_growth.png
+2026-02-10 14:56:22,623 INFO Wrote plot: C:\Users\jjf3\Projects\rewindOS_sfa_StarTrekSub_Tracker\out\starfleet_academy_non_episode_comment_growth.png
+2026-02-10 14:56:22,624 INFO Wrote dashboard HTML: C:\Users\jjf3\Projects\rewindOS_sfa_StarTrekSub_Tracker\out\dashboard_starfleet_academy.html
+2026-02-10 14:56:22,625 INFO Done.
+2026-02-10 14:57:10,004 INFO Searching r/startrek for 'Starfleet Academy' (limit=100, sort=new, t=all)
+2026-02-10 14:57:11,337 INFO Searching r/DaystromInstitute for 'Starfleet Academy' (limit=100, sort=new, t=all)
+2026-02-10 14:57:12,278 INFO Found 200 unique posts across subreddits/terms.
+2026-02-10 14:57:13,161 INFO Wrote plot: C:\Users\jjf3\Projects\rewindOS_sfa_StarTrekSub_Tracker\out\starfleet_academy_episode_comment_growth.png
+2026-02-10 14:57:14,187 INFO Wrote plot: C:\Users\jjf3\Projects\rewindOS_sfa_StarTrekSub_Tracker\out\starfleet_academy_non_episode_comment_growth.png
+2026-02-10 14:57:14,188 INFO Wrote dashboard HTML: C:\Users\jjf3\Projects\rewindOS_sfa_StarTrekSub_Tracker\out\dashboard_starfleet_academy.html
+2026-02-10 14:57:14,188 INFO Done.
